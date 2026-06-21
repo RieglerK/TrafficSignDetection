@@ -1,0 +1,21 @@
+path: /Users/rieglerk/Code/TrafficSignDetection/Data
+
+train:
+  - GTSRB/Processed/train/images
+  - LISA/Processed/train/images
+  - COCO/Processed/train/images
+
+val:
+  - GTSRB/Processed/val/images
+  - LISA/Processed/val/images
+  - COCO/Processed/val/images
+
+# Anzahl der Zielklassen
+nc: 4
+
+# Klassen-Mapping
+names:
+  0: stoppschild
+  1: vorfahrt_gewaehren
+  2: geschwindigkeitsbegrenzung
+  3: gefahrenzeichen
